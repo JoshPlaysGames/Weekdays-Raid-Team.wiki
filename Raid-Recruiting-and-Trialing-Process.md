@@ -1,0 +1,1 @@
+-- TODO: Add information on the raid recruiting and trialing process
