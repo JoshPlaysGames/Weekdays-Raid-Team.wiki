@@ -1,1 +1,1 @@
-[Raid Planning & Information](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/Raid-Planning-and-Information)
+[Raid Planning & Info](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/Raid-Planning-and-Information)
