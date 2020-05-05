@@ -1,1 +1,1 @@
- * Test Link #1?
+[Raid Planning & Information](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/Raid-Planning-and-Information)
