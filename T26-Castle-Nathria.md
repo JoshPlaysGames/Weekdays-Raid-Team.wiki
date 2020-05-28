@@ -15,4 +15,4 @@
 
 ## Map
 
-![Castle Nathria Map](https://wow.zamimg.com/uploads/screenshots/normal/883684.jpg)
+[![Castle Nathria Map](https://wow.zamimg.com/uploads/screenshots/normal/883684.jpg)](https://wow.zamimg.com/uploads/screenshots/normal/883684.jpg)
