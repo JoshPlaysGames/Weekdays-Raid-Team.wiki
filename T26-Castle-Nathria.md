@@ -4,9 +4,10 @@
 
 ### Shriekwing ([Doc](https://docs.google.com/spreadsheets/d/1AubVm0Dv0GLQnYS2lpb7o6HltpEWPdOVFTnjQJsLKTo/edit?usp=sharing))
 
-[  ] Heroic Planning / [  ] Heroic Resources 
-
-[  ] Mythic Planning / [  ] Mythic Resources
+- [ ] Heroic Planning
+- [ ] Heroic Resources
+- [ ] Mythic Planning
+- [ ] Mythic Resource
 
 ### Altimor the Huntsman ([Doc](https://docs.google.com/spreadsheets/d/1hIpPZR9v2k5zBw5DHhCrnqId2sQoDCzR3qYM74fJakM/edit?usp=sharing))
 
