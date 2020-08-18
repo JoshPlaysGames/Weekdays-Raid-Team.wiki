@@ -1,6 +1,6 @@
 # Raid Planning & Information
 
-## T26 Castle Nathria
+## [T26 - Castle Nathria](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria)
 
 1. [Shriekwing](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Shriekwing)
 2. [Altimor the Huntsman](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Altimor-the-Huntsman)
