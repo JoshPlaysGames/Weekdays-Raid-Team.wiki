@@ -1,4 +1,8 @@
-# SludgefistBoss Notes
+# Sludgefist Boss Notes
+
+## Resources
+
+* [Strategy Document](https://docs.google.com/spreadsheets/d/1XG8yLZIbcToh_MJobQQqYZGzKUhoQJ2oPtESqFlPjBg/edit?usp=sharing) (Leads Only)
 
 ## Map & Markers
 
