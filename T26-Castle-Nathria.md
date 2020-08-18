@@ -1,5 +1,11 @@
 # Castle Nathria
 
+## Resources
+
+### Castle Nathria Weak Aura Pack
+
+[LINK](https://wago.io/slraid1) A shared Weak Aura pack for Castle Nathria by Causese
+
 ## Bosses
 
 1. [Shriekwing](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Shriekwing)
