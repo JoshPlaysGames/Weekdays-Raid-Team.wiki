@@ -1,5 +1,25 @@
 # Castle Nathria
 
+
+## Resources
+
+### Castle Nathria Weak Aura Pack
+
+[[LINK]](https://wago.io/slraid1) A shared Weak Aura pack for Castle Nathria by Causese
+
+## Bosses
+
+1. [Shriekwing](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Shriekwing)
+2. [Altimor the Huntsman](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Altimor-the-Huntsman)
+3. [Hungering Destroyer](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Hungering-Destroyer)
+4. [Artificer Xy'Mox](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Artificer-Xy'Mox)
+5. [Sun King's Salvation](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Sun-King's-Salvation)
+6. [Lady Inerva Darkvein](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Lady-Inerva-Darkvein)
+7. [The Council of Blood](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-The-Council-of-Blood)
+8. [Sludgefist](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Sludgefist)
+9. [Stoneborne Generals](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Stoneborne-Generals)
+10. [Sire Denathrius](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Sire-Denathrius)
+
 ## Planning TODOs
 
 ### Shriekwing ([Doc](https://docs.google.com/spreadsheets/d/1AubVm0Dv0GLQnYS2lpb7o6HltpEWPdOVFTnjQJsLKTo/edit?usp=sharing))
@@ -23,24 +43,6 @@
 - [ ] Mythic Planning
 - [ ] Mythic Resource
 
-## Resources
-
-### Castle Nathria Weak Aura Pack
-
-[[LINK]](https://wago.io/slraid1) A shared Weak Aura pack for Castle Nathria by Causese
-
-## Bosses
-
-1. [Shriekwing](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Shriekwing)
-2. [Altimor the Huntsman](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Altimor-the-Huntsman)
-3. [Hungering Destroyer](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Hungering-Destroyer)
-4. [Artificer Xy'Mox](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Artificer-Xy'Mox)
-5. [Sun King's Salvation](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Sun-King's-Salvation)
-6. [Lady Inerva Darkvein](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Lady-Inerva-Darkvein)
-7. [The Council of Blood](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-The-Council-of-Blood)
-8. [Sludgefist](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Sludgefist)
-9. [Stoneborne Generals](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Stoneborne-Generals)
-10. [Sire Denathrius](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Sire-Denathrius)
 
 ## Map
 
