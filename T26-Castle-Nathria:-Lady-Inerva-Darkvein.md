@@ -1,4 +1,4 @@
-# Lady Inerva DarkveinBoss Notes
+# Lady Inerva Darkvein Boss Notes
 
 ## Resources
 
