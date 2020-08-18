@@ -43,6 +43,14 @@
 - [ ] Mythic Planning
 - [ ] Mythic Resource
 
+### Artificer Xy'Mox ([Doc](https://docs.google.com/spreadsheets/d/1vyBdYyNdkXV9gh7mcDb3BrJ3SMckX0w_nFS2c54OMb0/edit?usp=sharing))
+
+- [ ] Heroic Planning
+- [ ] Heroic Resources
+- [ ] Mythic Planning
+- [ ] Mythic Resource
+
+
 
 ## Map
 
