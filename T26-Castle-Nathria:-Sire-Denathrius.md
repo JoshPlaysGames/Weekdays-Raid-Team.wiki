@@ -1,4 +1,4 @@
-# Sire DenathriusBoss Notes
+# Sire Denathrius Boss Notes
 
 ## Resources
 
