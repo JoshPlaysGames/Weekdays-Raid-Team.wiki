@@ -5,7 +5,7 @@
 
 ### Castle Nathria Weak Aura Pack
 
-[[LINK]](https://wago.io/slraid1) A shared Weak Aura pack for Castle Nathria by Causese
+[[WAGO.io Link]](https://wago.io/slraid1) A shared Weak Aura pack for Castle Nathria by Causese
 
 ## Bosses
 
