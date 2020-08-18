@@ -16,6 +16,13 @@
 - [ ] Mythic Planning
 - [ ] Mythic Resource
 
+### Hungering Devourer ([Doc](https://docs.google.com/spreadsheets/d/12cckc_F_oI9RS2J3ijMpNl45GY25ldQR3DCwpsXHVRs/edit?usp=sharing))
+
+- [ ] Heroic Planning
+- [ ] Heroic Resources
+- [ ] Mythic Planning
+- [ ] Mythic Resource
+
 ## Resources
 
 ### Castle Nathria Weak Aura Pack
