@@ -1,4 +1,4 @@
-# The Council of BloodBoss Notes
+# The Council of Blood Boss Notes
 
 ## Resources
 
