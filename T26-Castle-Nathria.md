@@ -1,6 +1,6 @@
 # Castle Nathria
 
-## Planning
+## Planning TODOs
 
 ### Shriekwing ([Doc](https://docs.google.com/spreadsheets/d/1AubVm0Dv0GLQnYS2lpb7o6HltpEWPdOVFTnjQJsLKTo/edit?usp=sharing))
 
