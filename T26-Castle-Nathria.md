@@ -50,7 +50,12 @@
 - [ ] Mythic Planning
 - [ ] Mythic Resource
 
+### Sun King's Salvation ([Doc](https://docs.google.com/spreadsheets/d/1cQRHPwtYfBUUZ4XMImdR9aIhXt7e52vdIfzN0xHzmJs/edit?usp=sharing))
 
+- [ ] Heroic Planning
+- [ ] Heroic Resources
+- [ ] Mythic Planning
+- [ ] Mythic Resource
 
 ## Map
 
