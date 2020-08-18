@@ -57,6 +57,47 @@
 - [ ] Mythic Planning
 - [ ] Mythic Resource
 
+### Lady Inerva Darkvein ([Doc](https://docs.google.com/spreadsheets/d/1_y50trTVlAtIXSe8zKlpHHoq3GDmQyFRGHDyRe8ctkU/edit?usp=sharing))
+
+- [ ] Heroic Planning
+- [ ] Heroic Resources
+- [ ] Mythic Planning
+- [ ] Mythic Resource
+
+### The Council of Blood ([Doc](https://docs.google.com/spreadsheets/d/1sgJrVEd0DC9S-S6ay12OA_jGQjVCs9uPwiUmFkkMOqY/edit?usp=sharing))
+
+- [ ] Heroic Planning
+- [ ] Heroic Resources
+- [ ] Mythic Planning
+- [ ] Mythic Resource
+
+### Sludgefist ([Doc](https://docs.google.com/spreadsheets/d/1XG8yLZIbcToh_MJobQQqYZGzKUhoQJ2oPtESqFlPjBg/edit?usp=sharing))
+
+- [ ] Heroic Planning
+- [ ] Heroic Resources
+- [ ] Mythic Planning
+- [ ] Mythic Resource
+
+### Stoneborne Generals ([Doc](https://docs.google.com/spreadsheets/d/1ZPz0R5UJu9sbcW-CmUqSxq7Y3oy1RqRytPzbKieE2Sc/edit?usp=sharing))
+
+- [ ] Heroic Planning
+- [ ] Heroic Resources
+- [ ] Mythic Planning
+- [ ] Mythic Resource
+
+### Stoneborne Generals ([Doc](https://docs.google.com/spreadsheets/d/1ZPz0R5UJu9sbcW-CmUqSxq7Y3oy1RqRytPzbKieE2Sc/edit?usp=sharing))
+
+- [ ] Heroic Planning
+- [ ] Heroic Resources
+- [ ] Mythic Planning
+- [ ] Mythic Resource
+
+### Sire Denathrius ([Doc](https://docs.google.com/spreadsheets/d/1ia18pigsBLUI-ztdfEdXSNoYJptCCSjhg6cefD-sMbQ/edit?usp=sharing))
+
+- [ ] Heroic Planning
+- [ ] Heroic Resources
+- [ ] Mythic Planning
+- [ ] Mythic Resource
 ## Map
 
 [![Castle Nathria Map](https://wow.zamimg.com/uploads/screenshots/normal/883684.jpg)](https://wow.zamimg.com/uploads/screenshots/normal/883684.jpg)
