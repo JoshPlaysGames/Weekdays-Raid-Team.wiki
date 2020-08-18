@@ -1,5 +1,15 @@
 # Castle Nathria
 
+## Planning
+
+1. Shriekwing ([Doc](https://docs.google.com/spreadsheets/d/1AubVm0Dv0GLQnYS2lpb7o6HltpEWPdOVFTnjQJsLKTo/edit?usp=sharing)
+> [ ] Heroic Planning / [ ] Heroic Resources 
+> [ ] Mythic Planning / [ ] Mythic Resources
+
+1. Altimor the Huntsman ([Doc](https://docs.google.com/spreadsheets/d/1hIpPZR9v2k5zBw5DHhCrnqId2sQoDCzR3qYM74fJakM/edit?usp=sharing)
+> [ ] Heroic Planning / [ ] Heroic Resources 
+> [ ] Mythic Planning / [ ] Mythic Resources
+
 ## Resources
 
 ### Castle Nathria Weak Aura Pack
