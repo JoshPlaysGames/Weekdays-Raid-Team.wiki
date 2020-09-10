@@ -7,6 +7,11 @@
 
 [[Wago.io Link]](https://wago.io/slraid1) A shared Weak Aura pack for Castle Nathria by Causese
 
+### Schedule
+
+Nov 10th - Normal/Heroic Week
+Nov 17th - Mythic Week
+
 ## Bosses
 
 ### 1. [Shriekwing](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Shriekwing) ([Doc](https://docs.google.com/spreadsheets/d/1AubVm0Dv0GLQnYS2lpb7o6HltpEWPdOVFTnjQJsLKTo/edit?usp=sharing))
