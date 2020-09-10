@@ -1,4 +1,4 @@
-# Sun King's SalvationBoss Notes
+# Sun King's Salvation Boss Notes
 
 ## Resources
 
