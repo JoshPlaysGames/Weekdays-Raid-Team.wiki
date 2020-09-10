@@ -10,6 +10,7 @@
 ### Schedule
 
 Nov 10th - Normal/Heroic Week
+
 Nov 17th - Mythic Week
 
 ## Bosses
