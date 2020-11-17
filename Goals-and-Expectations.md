@@ -11,7 +11,7 @@ This is a simple expectation: You do not have to like everyone, but you **are **
 
 Although our preference would be that everyone gets along perfectly with one another, this is not a realistic expectation in any group setting. Our mission is outlined above, and we intend to achieve it as a full roster composed of players that work well together.
 
-This is a fundamental philosophy for our group that we take very seriously. Any violations of this expectation will be addressed either publicly or privately by Weekdays leadership.
+This is a fundamental philosophy for our group that we take very seriously. Any violations of this expectation will be addressed either publicly or privately by Weekdays' leadership.
 
 ## Respecting Raid Time
 
