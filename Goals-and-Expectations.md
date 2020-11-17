@@ -1,6 +1,6 @@
 # Weekdays Raid Team Goals and Expectations
 
-This document outlines the high level goals and expectations of the Weekdays raid team. If you are looking for Shadowlands or Raid Specific expectations, check the [Goals, Plans, and Expectations - Nathria](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/Goals,-Plans,-and-Expectations-(Castle-Nathria)) page instead.
+_This document outlines the high level goals and expectations of the Weekdays raid team. If you are looking for Shadowlands or Raid Specific expectations, check the [Goals, Plans, and Expectations - Nathria](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/Goals,-Plans,-and-Expectations-(Castle-Nathria)) page instead._
 
 ## Mission Statement
 
