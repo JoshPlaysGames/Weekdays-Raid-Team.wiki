@@ -6,7 +6,8 @@ _This document outlines the high level goals and expectations of the Weekdays ra
 
 The Weekdays raid team was formed with the goal of completing end game content as a six hour (two day) a week raid team in a highly focused, efficient environment.
 
-## Respecting Players
+## Respect The Players
+
 This is a simple expectation: You do not have to like everyone, but you are expected to treat everyone with basic decency and maturity while raiding. 
 
 Although our preference would be that everyone gets along perfectly with one another, this is not a realistic expectation in any group setting. Our mission is outlined above, and we intend to achieve it as a full roster composed of players that work well together.
