@@ -14,7 +14,7 @@ Although our preference would be that everyone gets along perfectly with one ano
 
 _This is a fundamental philosophy for our group that we take very seriously. Any violations of this expectation will be addressed either publicly or privately by Weekdays leadership._
 
-## Respect the Raid - _### In Raid_
+## Respect the Raid - _In Raid_
 
 Raiding for six hours a week does not give us a lot of time to accomplish all of the goals we set out to complete every tier. Because of this, Weekdays leadership team puts in extensive work to prepare for every raid night with the expectation that raiders show up prepared to maximize the time we have. 
 
@@ -27,7 +27,7 @@ To the best of your ability, please attend raid:
 
 _Failure to meet these expectations does not immediately disqualify you from raiding, but is likely to be a factor in determining the roster for current and future encounters._
 
-## Respect the Raid - Outside of Raid
+## Respect the Raid - _Outside of Raid_
 
 We respect that people have lives outside of the game, and as such will never expect players to put the game before their outside lives. However, there is a lot of work that players can do outside of raid to appropriately prepare their characters.
 
@@ -38,7 +38,7 @@ We respect that people have lives outside of the game, and as such will never ex
 
 _While maintaining a game-life balance is important, we also acknowledge that players who are able to spend more time preparing for raids will likely have advantages over players who are unable to, and may be prioritized for their raid spot._
 
-## Respect The Process - Roster Building
+## Respect The Process - _Roster Building_
 
 Weekdays is a Mythic progression focused team and because of this it is obvious that only 20 raiders are able to progress or kill a boss at any given time. However, it is our philosophy that all successful encounters are a product of our entire roster, not just the 20 raiders in the instance.
 
@@ -51,7 +51,7 @@ Weekdays’ leadership team will always aim to utilize a varying combination of 
 
 _The goal is that every member of the team will be able to experience all content while it is still current, but in order to move through the raid quickly we may need to cycle people around to make that happen._
 
-## Respect the Feedback - Leadership Team
+## Respect the Feedback - _Leadership Team_
 
 At the end of the day we play this game because we seek enjoyment out of it, whether that comes from the progression, the content, or the people we choose to play with. These expectations are in place because the Weekdays’ leadership team believes these best reflect the shared goals and expectations of our roster as a whole, and gives us an environment to succeed together.
 
