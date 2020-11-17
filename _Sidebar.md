@@ -1,4 +1,5 @@
 * [Landing Page](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki)
+* [Goals and Expectations](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/Goals-and-Expectations)
 * [Latest Raid (Castle Nathria)](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria)
 * [Raid Planning & Info](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/Raid-Planning-and-Information)
 * [Recruiting & Trials](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/Raid-Recruiting-and-Trialing-Process)
