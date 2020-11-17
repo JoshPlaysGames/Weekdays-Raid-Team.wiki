@@ -14,7 +14,7 @@ Although our preference would be that everyone gets along perfectly with one ano
 
 _This is a fundamental philosophy for our group that we take very seriously. Any violations of this expectation will be addressed either publicly or privately by Weekdays leadership._
 
-## Respect the Raid - ### ## _In Raid_
+## Respect the Raid - _### In Raid_
 
 Raiding for six hours a week does not give us a lot of time to accomplish all of the goals we set out to complete every tier. Because of this, Weekdays leadership team puts in extensive work to prepare for every raid night with the expectation that raiders show up prepared to maximize the time we have. 
 
