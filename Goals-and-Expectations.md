@@ -31,10 +31,11 @@ _Failure to meet these expectations does not immediately disqualify you from rai
 
 We respect that people have lives outside of the game, and as such will never expect players to put the game before their outside lives. However, there is a lot of work that players can do outside of raid to appropriately prepare their characters.
 
-1. Examples of this may include:
-2. Staying on top of your class knowledge
-3. Staying up to date with character power and gear
-4. Making use of or contributing to any resources created by the leadership team 
+Examples of this may include:
+
+1. Staying on top of your class knowledge
+2. Staying up to date with character power and gear
+3. Making use of or contributing to any resources created by the leadership team 
 
 _While maintaining a game-life balance is important, we also acknowledge that players who are able to spend more time preparing for raids will likely have advantages over players who are unable to, and may be prioritized for their raid spot._
 
