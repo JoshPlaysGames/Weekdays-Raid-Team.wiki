@@ -1,7 +1,7 @@
 ## Raid Leaders
 
 * Arantola _(Daz)_
-* Shikiryougi _(Leo)_
+* Blunkdaddy _(Leo)_
 
 ## Leads
 
