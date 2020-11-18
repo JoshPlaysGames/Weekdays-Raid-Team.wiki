@@ -1,6 +1,6 @@
 ## Raid Leaders
 
-* Arantola
+* Arantola _(Daz)_
 * Shikiryougi _(Leo)_
 
 ## Leads
