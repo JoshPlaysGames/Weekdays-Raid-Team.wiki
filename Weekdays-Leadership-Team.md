@@ -1,5 +1,10 @@
-Arantola
-Shikiryougi - _Leo_
-Tâl
-Valen
-Hirishin
+## Raid Leaders
+
+* Arantola
+* Shikiryougi _(Leo)_
+
+## Leads
+
+* Tâl
+* Valen
+* Hirishin
