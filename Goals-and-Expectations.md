@@ -43,10 +43,11 @@ _While maintaining a game-life balance is important, we also acknowledge that pl
 
 Weekdays is a Mythic progression focused team and because of this it is obvious that only 20 raiders are able to progress or kill a boss at any given time. However, it is our philosophy that all successful encounters are a product of our entire roster, not just the 20 raiders in the instance.
 
-1. Factors that determine who is in and who is out vary per encounter and per night, such as:
-2. Player throughput and mechanical performance
-3. Player availability
-4. Strategy and composition
+Factors that determine who is in and who is out vary per encounter and per night, such as:
+
+1. Player throughput and mechanical performance
+2. Player availability
+3. Strategy and composition
 
 Weekdays’ leadership team will always aim to utilize a varying combination of 20 players that allows us to put our best foot forward as a team during progression. 
 
