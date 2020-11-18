@@ -4,7 +4,7 @@ _This document outlines the high level goals and expectations of the Weekdays ra
 
 ## Mission Statement
 
-The Weekdays raid team was formed with the goal of completing end game content as a six hour (two day) a week raid team in a highly focused, efficient environment.
+The Weekdays raid team was formed with the goal of completing the highest available end game content as a six hour (two day) a week raid team in a highly focused, efficient environment.
 
 ## Respect The Players
 
