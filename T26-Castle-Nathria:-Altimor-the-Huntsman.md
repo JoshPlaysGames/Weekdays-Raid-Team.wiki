@@ -1,8 +1,16 @@
 # Altimor the Huntsman Boss Notes
 
+[Castle Nathria Master Page](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria)
+
 ## Resources
 
+* [ReadyCheckPull Guide - Preview](https://www.youtube.com/watch?v=2Zu_igLWBH8)
+* [FatbossTV Guide - Pending]
+* Occasional Excellence Visuals [Phase 1](https://i.imgur.com/5XIOGlm.mp4), [Phase 2](https://i.imgur.com/If1uqkU.mp4)
 * [Strategy Document](https://docs.google.com/spreadsheets/d/1hIpPZR9v2k5zBw5DHhCrnqId2sQoDCzR3qYM74fJakM/edit?usp=sharing) (Leads Only)
+
+## ERT Note Template
+
 
 ## Map & Markers
 
