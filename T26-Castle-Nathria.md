@@ -7,11 +7,15 @@
 
 [[Wago.io Link]](https://wago.io/slraid1) A shared Weak Aura pack for Castle Nathria by Causese
 
+**Video Guides**
+[[ReadyCheckPull Video Guides]](https://www.youtube.com/playlist?list=PLhx6nABtx9XM5pgLo86Vv3SxDM1bJQnUf)
+[[FatbossTV Previews]](https://www.youtube.com/watch?v=ge-85Q_7hpA&list=PLu3dsh6Bc2HVfy1Y899UDYKn41Pc3wkn4)
+
 ### Schedule
 
-Nov 10th - Normal/Heroic Week
+December 8th - Normal/Heroic Week
 
-Nov 17th - Mythic Week
+December 15th - Mythic Week
 
 ## Bosses
 
