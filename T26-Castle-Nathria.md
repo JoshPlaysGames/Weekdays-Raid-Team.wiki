@@ -23,8 +23,8 @@ December 15th - Mythic Week
 
 ### 1. [Shriekwing](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Shriekwing) ([Doc](https://docs.google.com/spreadsheets/d/1AubVm0Dv0GLQnYS2lpb7o6HltpEWPdOVFTnjQJsLKTo/edit?usp=sharing))
 
-- [ ] Heroic Planning - Tal/Tola
-- [ ] Heroic Resources
+- [X] Heroic Planning - Tal/Tola
+- [X] Heroic Resources
 - [ ] Mythic Planning
 - [ ] Mythic Resource
 
