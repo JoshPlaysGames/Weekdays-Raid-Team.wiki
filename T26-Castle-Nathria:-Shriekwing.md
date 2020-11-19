@@ -1,5 +1,7 @@
 # Shriekwing Boss Notes
 
+[Castle Nathria Master Page](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria)
+
 ## Resources
 
 * [ReadyCheckPull Guide](https://www.youtube.com/watch?v=pHnQ3OdeWdw&list=PLhx6nABtx9XM5pgLo86Vv3SxDM1bJQnUf&index=1)
