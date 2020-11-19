@@ -7,7 +7,7 @@
 * Occasional Excellence Visuals [Phase 1](https://i.imgur.com/5XIOGlm.mp4), [Phase 2](https://i.imgur.com/If1uqkU.mp4)
 * [Strategy Document](https://docs.google.com/spreadsheets/d/1AubVm0Dv0GLQnYS2lpb7o6HltpEWPdOVFTnjQJsLKTo/edit?usp=sharing) (Leads Only)
 
-## ERT Notes
+## ERT Note Template
 
 
 
