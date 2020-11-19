@@ -4,10 +4,10 @@
 
 ## Resources
 
-* [ReadyCheckPull Guide - Preview](https://www.youtube.com/watch?v=2Zu_igLWBH8)
+* [[ReadyCheckPull Heroic Guide - Preview]](https://www.youtube.com/watch?v=2Zu_igLWBH8)
 * [FatbossTV Guide - Pending]
 * Occasional Excellence Visuals [Phase 1](https://i.imgur.com/1WDhgm1.mp4), [Phase 2](https://i.imgur.com/rvOx4vv.mp4), [Phase 3](https://i.imgur.com/KFVMMyq.mp4)
-* [Strategy Document](https://docs.google.com/spreadsheets/d/1hIpPZR9v2k5zBw5DHhCrnqId2sQoDCzR3qYM74fJakM/edit?usp=sharing) (Leads Only)
+* [[Strategy Document]](https://docs.google.com/spreadsheets/d/1hIpPZR9v2k5zBw5DHhCrnqId2sQoDCzR3qYM74fJakM/edit?usp=sharing) (Leads Only)
 
 ## ERT Note Template
 
