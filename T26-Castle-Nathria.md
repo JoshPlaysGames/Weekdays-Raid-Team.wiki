@@ -37,8 +37,8 @@ December 15th - Mythic Week
 
 ### 3. [Hungering Destroyer](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Hungering-Destroyer) ([Doc](https://docs.google.com/spreadsheets/d/12cckc_F_oI9RS2J3ijMpNl45GY25ldQR3DCwpsXHVRs/edit?usp=sharing))
 
-- [ ] Heroic Planning Hirishin/Tola
-- [ ] Heroic Resources
+- [X] Heroic Planning Hirishin/Tola
+- [X] Heroic Resources
 - [ ] Mythic Planning
 - [ ] Mythic Resource
 
