@@ -30,8 +30,8 @@ December 15th - Mythic Week
 
 ### 2. [Altimor the Huntsman](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria:-Altimor-the-Huntsman) ([Doc](https://docs.google.com/spreadsheets/d/1hIpPZR9v2k5zBw5DHhCrnqId2sQoDCzR3qYM74fJakM/edit?usp=sharing))
 
-- [ ] Heroic Planning - Tal/Tola
-- [ ] Heroic Resources
+- [X] Heroic Planning - Tal/Tola
+- [X] Heroic Resources
 - [ ] Mythic Planning
 - [ ] Mythic Resource
 
