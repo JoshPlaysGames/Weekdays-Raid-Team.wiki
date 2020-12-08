@@ -8,6 +8,7 @@
 ||Candymoon|Druid|||
 ||Cynicalpries|Priest|Druid||
 ||Dösa|Shaman|Druid||
+||Lewis _- Trial_|Shaman|||
 ||Akkiira _- Trial_|Monk|||
 |**DPS**|Shikiryougi|Shaman|Rogue|DH|
 ||Hirishin|Warrior|Shaman||
@@ -19,7 +20,6 @@
 ||Aquí|Warlock|Druid|Priest|
 ||Chickén|Druid|Priest|Shaman|
 ||Tâl|Mage|Priest|Shaman|
-||Supahobbo|Mage|Priest||
 ||Piccle|Hunter|Rogue||
 ||Neshø|Mage|Hunter|Shaman|
 ||Conradlenoir|Warlock|||
@@ -27,5 +27,6 @@
 ||Alestroms _- Trial_|Shaman|||
 ||Jammersmage _- Trial_|Mage|||
 ||Brewce _- Trial_|Priest|||
+||Solotwo _- Trial_|Mage|Druid||
 ||Impromptu _- Trial_|Shaman|||
 ||Nemain _- Trial_|Hunter|Rogue||
