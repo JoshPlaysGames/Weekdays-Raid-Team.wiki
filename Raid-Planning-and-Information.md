@@ -1,3 +1,5 @@
+**CURRENTLY NOT UPDATED - REFER TO #WEEKDAYS-RESOURCES IN DISCORD FOR GUIDES AND PLANNING**
+
 # Raid Planning & Information
 
 ## [T26 - Castle Nathria](https://github.com/JoshPlaysGames/Weekdays-Raid-Team/wiki/T26-Castle-Nathria)
