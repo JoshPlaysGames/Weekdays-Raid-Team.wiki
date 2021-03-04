@@ -12,32 +12,33 @@
 ## ERT Note Template
 
 Old Note: 
-`{H}{time:0:05} Dancing Fever 1 - {spell:165775} |cffc31d39Twocolors|r {spell:64843} |cfffefefeBebecita|r`
-`{time:1:40} Dancing Fever 2 - {spell:165775} |cffc31d39Drtiger|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r`
-`{time:2:40} Dancing Fever 3 - {spell:165775} |cffc31d39Twocolors|r {spell:62618} Cynicalpries {spell:98008}{spell:108280} |cff006fdcDösa|r `
-`{time:3:40} Dancing Fever 4 - {spell:165775} |cffc31d39Drtiger|r {spell:196718} |cffa22fc8Goldroger|r`
-`{spell:31821} |cfff38bb9Hólywarriors|r {spell:97462} |cffc59a6cHirishin|r `
-`{time:4:55} Dancing Fever 5 - {spell:165775} |cffc31d39Twocolors|r {spell:64843} |cfffefefeBebecita|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r`
-`{time:5:55} Dancing Fever 6 - {spell:165775} |cffc31d39Drtiger|r {spell:62618} Cynicalpries {spell:98008}{spell:108280} |cff006fdcDösa|r `
-`{time:6:55} Dancing Fever 7 - {spell:165775} |cffc31d39Twocolors|r |cffa22fc8Goldroger|r`
-`{spell:31821} |cfff38bb9Hólywarriors|r {spell:97462} |cffc59a6cHirishin|r`
-`{time:8:15} Danving Fever 8 - {spell:165775} |cffc31d39Drtiger|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r`
-`{time:9:15} Dancing Fever 9 - {spell:165775} |cffc31d39Twocolors|r {spell:98008}{spell:108280} |cff006fdcDösa|r`
-`{/H}{T, D}{time:0:05} Dancing Fever 1 - {spell:165775} |cffc31d39Twocolors|r {spell:64843}`
-`{time:1:40} Dancing Fever 2 - {spell:165775} |cffc31d39Drtiger|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r`
-`{time:2:40} Dancing Fever 3 - {spell:165775} |cffc31d39Twocolors|r {spell:62618}{spell:98008}{spell:108280} |cff006fdcDösa|r `
-`{time:3:40} Dancing Fever 4 - {spell:165775} |cffc31d39Drtiger|r {spell:196718}{spell:31821}{spell:97462}`
-`{time:4:55} Dancing Fever 5 - {spell:165775} |cffc31d39Twocolors|r {spell:64843} {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r`
-`{time:5:55} Dancing Fever 6 - {spell:165775} |cffc31d39Drtiger|r {spell:62618}{spell:98008}{spell:108280} |cff006fdcDösa|r `
-`{time:6:55} Dancing Fever 7 - {spell:165775} |cffc31d39Twocolors|r {spell:196718}{spell:31821}{spell:97462}`
-`{time:8:15} Danving Fever 8 - {spell:165775} |cffc31d39Drtiger|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r`
-`{time:9:15} Dancing Fever 9 - {spell:165775} |cffc31d39Twocolors|r {spell:98008}{spell:108280} |cff006fdcDösa|r`
-`{/T, D}`
-`{P}Frieda > Stavros > Niklaus`
-`Lust on Niklaus 100%`
-`Jumps: 3 people -> 2 people`
-`First Big Add: Kill, Second Add right before 50% and kill during intermission`
-`{/P}`
+`{H}{time:0:05} Dancing Fever 1 - {spell:165775} |cffc31d39Twocolors|r {spell:64843} |cfffefefeBebecita|r
+{time:1:40} Dancing Fever 2 - {spell:165775} |cffc31d39Drtiger|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r
+{time:2:40} Dancing Fever 3 - {spell:165775} |cffc31d39Twocolors|r {spell:62618} Cynicalpries {spell:98008}{spell:108280} |cff006fdcDösa|r 
+{time:3:40} Dancing Fever 4 - {spell:165775} |cffc31d39Drtiger|r {spell:196718} |cffa22fc8Goldroger|r
+{spell:31821} |cfff38bb9Hólywarriors|r {spell:97462} |cffc59a6cHirishin|r 
+{time:4:55} Dancing Fever 5 - {spell:165775} |cffc31d39Twocolors|r {spell:64843} |cfffefefeBebecita|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r
+{time:5:55} Dancing Fever 6 - {spell:165775} |cffc31d39Drtiger|r {spell:62618} Cynicalpries {spell:98008}{spell:108280} |cff006fdcDösa|r 
+{time:6:55} Dancing Fever 7 - {spell:165775} |cffc31d39Twocolors|r |cffa22fc8Goldroger|r
+{spell:31821} |cfff38bb9Hólywarriors|r {spell:97462} |cffc59a6cHirishin|r
+{time:8:15} Danving Fever 8 - {spell:165775} |cffc31d39Drtiger|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r
+{time:9:15} Dancing Fever 9 - {spell:165775} |cffc31d39Twocolors|r {spell:98008}{spell:108280} |cff006fdcDösa|r
+{/H}{T, D}{time:0:05} Dancing Fever 1 - {spell:165775} |cffc31d39Twocolors|r {spell:64843}
+{time:1:40} Dancing Fever 2 - {spell:165775} |cffc31d39Drtiger|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r
+{time:2:40} Dancing Fever 3 - {spell:165775} |cffc31d39Twocolors|r {spell:62618}{spell:98008}{spell:108280} |cff006fdcDösa|r 
+{time:3:40} Dancing Fever 4 - {spell:165775} |cffc31d39Drtiger|r {spell:196718}{spell:31821}{spell:97462}
+{time:4:55} Dancing Fever 5 - {spell:165775} |cffc31d39Twocolors|r {spell:64843} {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r
+{time:5:55} Dancing Fever 6 - {spell:165775} |cffc31d39Drtiger|r {spell:62618}{spell:98008}{spell:108280} |cff006fdcDösa|r 
+{time:6:55} Dancing Fever 7 - {spell:165775} |cffc31d39Twocolors|r {spell:196718}{spell:31821}{spell:97462}
+{time:8:15} Danving Fever 8 - {spell:165775} |cffc31d39Drtiger|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r
+{time:9:15} Dancing Fever 9 - {spell:165775} |cffc31d39Twocolors|r {spell:98008}{spell:108280} |cff006fdcDösa|r
+{/T, D}
+{P}Frieda > Stavros > Niklaus
+Lust on Niklaus 100%
+Jumps: 3 people -> 2 people
+First Big Add: Kill, Second Add right before 50% and kill during intermission
+{/P}`
+
 
 
 ## Map & Markers
