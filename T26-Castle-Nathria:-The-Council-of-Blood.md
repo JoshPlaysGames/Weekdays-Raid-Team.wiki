@@ -12,7 +12,7 @@
 ## ERT Note Template
 
 Old Note: 
-`{H}{time:0:05} Dancing Fever 1 - {spell:165775} |cffc31d39Twocolors|r {spell:64843} |cfffefefeBebecita|r
+```{H}{time:0:05} Dancing Fever 1 - {spell:165775} |cffc31d39Twocolors|r {spell:64843} |cfffefefeBebecita|r
 {time:1:40} Dancing Fever 2 - {spell:165775} |cffc31d39Drtiger|r {spell:98008}{spell:108280} |cff006fdcBiggestbuns|r
 {time:2:40} Dancing Fever 3 - {spell:165775} |cffc31d39Twocolors|r {spell:62618} Cynicalpries {spell:98008}{spell:108280} |cff006fdcDösa|r 
 {time:3:40} Dancing Fever 4 - {spell:165775} |cffc31d39Drtiger|r {spell:196718} |cffa22fc8Goldroger|r
@@ -37,7 +37,7 @@ Old Note:
 Lust on Niklaus 100%
 Jumps: 3 people -> 2 people
 First Big Add: Kill, Second Add right before 50% and kill during intermission
-{/P}`
+{/P}```
 
 
 
